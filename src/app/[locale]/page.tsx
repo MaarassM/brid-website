@@ -1,15 +1,22 @@
-import { useTranslations } from "next-intl";
+import { Hero } from "@/components/sections/hero";
+import { About } from "@/components/sections/about";
+import { ServiceSection } from "@/components/sections/service-section";
+import { Gallery } from "@/components/sections/gallery";
+import { References } from "@/components/sections/references";
+import { Contact } from "@/components/sections/contact";
+import { services } from "@/data/services";
 
 export default function HomePage() {
-  const t = useTranslations("hero");
-
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center gap-4">
-      <p className="text-sm font-light text-brand-turquoise tracking-widest uppercase">{t("eyebrow")}</p>
-      <h1 className="text-5xl font-semibold tracking-tight">
-        {t("title1")} <span className="text-brand-turquoise">{t("title2")}</span>
-      </h1>
-      <p className="text-lg font-light text-zinc-400">{t("subtitle")}</p>
-    </div>
+    <>
+      <Hero />
+      <About />
+      {services.map((service) => (
+        <ServiceSection key={service.id} config={service} />
+      ))}
+      <Gallery />
+      <References />
+      <Contact />
+    </>
   );
 }
