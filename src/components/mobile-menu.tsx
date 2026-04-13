@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { cn } from "@/lib/utils";
 
@@ -39,7 +40,7 @@ export function MobileMenu({ open, onClose, onNavClick, onSwitchLocale, locale, 
       )}
     >
       <div className="flex items-center justify-between px-6 h-16 border-b border-brand-border-dark">
-        <span className="text-white text-sm font-semibold tracking-wider">BRID</span>
+        <Image src="/logo_cyan.png" alt="BRID" width={100} height={40} className="h-8 w-auto object-contain" />
         <button onClick={onClose} className="text-white">
           <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 18L18 6M6 6l12 12" />

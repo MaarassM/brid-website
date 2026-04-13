@@ -6,17 +6,40 @@ import { scrollToSection } from "@/lib/utils";
 import { ScrollReveal } from "@/components/ui/scroll-reveal";
 
 const serviceCards = [
-  { id: "gradevinski-radovi", titleKey: "card1_title", descKey: "card1_desc", icon: "⬡" },
-  { id: "vodoinstalacije", titleKey: "card2_title", descKey: "card2_desc", icon: "◇" },
-  { id: "montazni-objekti", titleKey: "card3_title", descKey: "card3_desc", icon: "△" },
-  { id: "racunovodstvo", titleKey: "card4_title", descKey: "card4_desc", icon: "○" },
+  {
+    id: "gradevinski-radovi",
+    titleKey: "card1_title",
+    descKey: "card1_desc",
+    icon: "⬡",
+  },
+  {
+    id: "vodoinstalacije",
+    titleKey: "card2_title",
+    descKey: "card2_desc",
+    icon: "◇",
+  },
+  {
+    id: "montazni-objekti",
+    titleKey: "card3_title",
+    descKey: "card3_desc",
+    icon: "△",
+  },
+  {
+    id: "racunovodstvo",
+    titleKey: "card4_title",
+    descKey: "card4_desc",
+    icon: "○",
+  },
 ];
 
 export function Hero() {
   const t = useTranslations("hero");
 
   return (
-    <section id="hero" className="relative min-h-screen flex flex-col justify-center">
+    <section
+      id="hero"
+      className="relative min-h-screen flex flex-col justify-center"
+    >
       {/* Background image + overlay */}
       <div className="absolute inset-0 -z-10">
         <Image
@@ -30,8 +53,19 @@ export function Hero() {
       </div>
 
       {/* Content */}
-      <div className="max-w-7xl mx-auto px-6 pt-32 pb-16 flex-1 flex flex-col justify-center">
+      <div className="max-w-7xl mx-auto px-6 pt-32 pb-16 flex-1 flex flex-col justify-center items-center text-center">
         <ScrollReveal>
+          <Image
+            src="/logo_cyan.png"
+            alt="BRID"
+            width={180}
+            height={72}
+            className="h-24 w-auto object-contain mb-8"
+            priority
+          />
+        </ScrollReveal>
+
+        <ScrollReveal delay={0.05}>
           <p className="text-xs font-medium tracking-[3px] uppercase text-brand-turquoise mb-6">
             {t("eyebrow")}
           </p>
@@ -39,13 +73,14 @@ export function Hero() {
 
         <ScrollReveal delay={0.1}>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight leading-tight mb-4">
-            {t("title1")}<br />
+            {t("title1")}
+            <br />
             <span className="text-brand-turquoise">{t("title2")}</span>
           </h1>
         </ScrollReveal>
 
         <ScrollReveal delay={0.2}>
-          <p className="text-base md:text-lg font-light text-zinc-400 max-w-xl mb-8">
+          <p className="text-base md:text-lg font-light text-zinc-400 max-w-xl mb-8 text-center">
             {t("subtitle")}
           </p>
         </ScrollReveal>
@@ -69,9 +104,15 @@ export function Hero() {
                 onClick={() => scrollToSection(card.id)}
                 className="bg-brand-anthracite hover:bg-brand-dark transition-colors p-5 text-center w-full h-full"
               >
-                <span className="text-xl text-brand-turquoise font-light block mb-2">{card.icon}</span>
-                <p className="text-sm font-normal text-white">{t(card.titleKey as Parameters<typeof t>[0])}</p>
-                <p className="text-xs font-light text-zinc-500 mt-1">{t(card.descKey as Parameters<typeof t>[0])}</p>
+                <span className="text-xl text-brand-turquoise font-light block mb-2">
+                  {card.icon}
+                </span>
+                <p className="text-sm font-normal text-white">
+                  {t(card.titleKey as Parameters<typeof t>[0])}
+                </p>
+                <p className="text-xs font-light text-zinc-500 mt-1">
+                  {t(card.descKey as Parameters<typeof t>[0])}
+                </p>
               </button>
             </ScrollReveal>
           ))}

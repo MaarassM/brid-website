@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { useTranslations } from "next-intl";
 import { usePathname, useRouter } from "next/navigation";
 import { cn, scrollToSection } from "@/lib/utils";
+import Image from "next/image";
 import { MobileMenu } from "./mobile-menu";
 
 export function Navbar() {
@@ -60,11 +61,15 @@ export function Navbar() {
       >
         <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
           {/* Logo */}
-          <a href={`/${locale}`} className="flex items-center gap-2">
-            <div className="w-8 h-8 border-[1.5px] border-brand-turquoise rounded-full flex items-center justify-center">
-              <span className="text-brand-turquoise text-sm font-semibold">B</span>
-            </div>
-            <span className="text-white text-sm font-semibold tracking-wider">BRID</span>
+          <a href={`/${locale}`} className="flex items-center">
+            <Image
+              src="/logo_cyan.png"
+              alt="BRID"
+              width={140}
+              height={56}
+              className="h-11 w-auto object-contain"
+              priority
+            />
           </a>
 
           {/* Desktop links */}
