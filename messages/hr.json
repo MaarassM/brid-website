@@ -1,0 +1,192 @@
+{
+  "nav": {
+    "about": "O nama",
+    "services": "Usluge",
+    "gallery": "Naši radovi",
+    "references": "Reference",
+    "contact": "Kontakt",
+    "careers": "Postani dio tima",
+    "construction": "Građevinski radovi",
+    "plumbing": "Vodoinstalacije",
+    "prefab": "Montažni objekti",
+    "accounting": "Računovodstvo"
+  },
+  "lang": {
+    "hr": "HR",
+    "en": "EN"
+  },
+  "hero": {
+    "eyebrow": "BRID d.o.o. · Pula, Istra",
+    "title1": "Gradimo. Instaliramo.",
+    "title2": "Ostvarujemo.",
+    "subtitle": "Više od 25 godina iskustva u građevini, vodoinstalacijama i montažnim objektima.",
+    "cta": "Zatražite ponudu",
+    "card1_title": "Građevinski radovi",
+    "card1_desc": "Adaptacije, fasade, ključ u ruke",
+    "card2_title": "Vodoinstalacije",
+    "card2_desc": "Kućne i magistralne mreže",
+    "card3_title": "Montažni objekti",
+    "card3_desc": "SIP paneli, bilo koja lokacija",
+    "card4_title": "Računovodstvo",
+    "card4_desc": "Kompletne usluge za poduzetnike"
+  },
+  "about": {
+    "title": "BRID d.o.o. — Više od 25 godina iskustva",
+    "text": "BRID d.o.o. osnovan je u Puli s vizijom pružanja kompletnih građevinskih usluga na području Istre. Od malih adaptacija stanova do velikih infrastrukturnih projekata poput Aglomeracije Pula sjever, naša ekipa od 15+ stručnjaka pokriva sve — od prvog iskopa do predaje ključa. Uz građevinu, uspješno vodimo i računovodstveni ured s više od 50 aktivnih klijenata.",
+    "stat1_num": "25+",
+    "stat1_label": "Godina iskustva",
+    "stat2_num": "200+",
+    "stat2_label": "Završenih projekata",
+    "stat3_num": "50+",
+    "stat3_label": "Klijenata računovodstva",
+    "stat4_num": "15+",
+    "stat4_label": "Članova tima"
+  },
+  "services": {
+    "construction": {
+      "title": "Građevinski radovi",
+      "intro": "S više od 25 godina iskustva na terenu, izvodimo sve vrste građevinskih radova — od pripreme terena do predaje ključa. Radimo na području Istre, a po potrebi i širom Hrvatske.",
+      "items": [
+        "Iskopi i zemljani radovi",
+        "Adaptacije i rekonstrukcije",
+        "Ventilirane fasade",
+        "Izgradnja objekata ključ u ruke",
+        "Knauf pregradni zidovi i spušteni stropovi",
+        "Gletanje i priprema površina",
+        "Bojanje",
+        "Aluminijska stolarija",
+        "Ostali građevinski radovi"
+      ],
+      "why_title": "Zašto BRID?",
+      "why_text": "Iskusna ekipa, vlastita mehanizacija i oprema, te fleksibilnost da odgovorimo na svaki zahtjev — od manjih adaptacija do kompletne izgradnje.",
+      "cta": "Zatražite ponudu"
+    },
+    "plumbing": {
+      "title": "Vodoinstalacije",
+      "intro": "Izvodimo sve vrste vodoinstalacijskih radova — od kućnih instalacija i podnog grijanja do kompleksnih vodoopskrbnih mreža. Iskustvo stečeno na projektima poput Aglomeracije Pula sjever jamči kvalitetu i pouzdanost na svakoj razini.",
+      "items": [
+        "Kućne vodoinstalacije — vodovod, kanalizacija, kupaonica, WC, kuhinja",
+        "Podno grijanje — postavljanje toplinske izolacije i montaža cijevi podnog grijanja",
+        "Vodoopskrbna mreža — magistralni vodovi, armaturni ormari, vodomjerna okna",
+        "Sanacija i rekonstrukcija postojećih instalacija",
+        "Priključci na javnu mrežu"
+      ],
+      "why_title": "Zašto BRID?",
+      "why_text": "Iskustvo na projektima poput Aglomeracije Pula sjever jamči kvalitetu i pouzdanost na svakoj razini — od kućne kupaonice do magistralnog voda.",
+      "cta": "Zatražite ponudu"
+    },
+    "prefab": {
+      "title": "Montažni objekti",
+      "intro": "Projektiramo i gradimo montažne objekte od SIP panela — brzo, kvalitetno i na bilo kojoj lokaciji. Od ugostiteljskih objekata do ureda i sanitarnih čvorova, dolazimo i tamo gdje drugi ne mogu.",
+      "items": [
+        "Montažni ugostiteljski objekti — barovi, fast food, restorani",
+        "Montažni uredi i poslovni prostori",
+        "Montažni sanitarni čvorovi",
+        "Montažne praone rublja",
+        "Prilagodba svakoj lokaciji i namjeni — uključujući teško pristupačne lokacije"
+      ],
+      "tab1": "SIP paneli",
+      "tab2": "Po mjeri",
+      "why_title": "Zašto BRID?",
+      "why_text": "Dolazimo i tamo gdje drugi ne mogu — Beach Bar Pleme u Raklju dostupan je samo pješačkom stazom, a mi smo ga izgradili od temelja.",
+      "cta": "Zatražite ponudu"
+    },
+    "accounting": {
+      "title": "Računovodstvo",
+      "intro": "Računovodstveni ured BRID d.o.o. pruža kompletne računovodstvene usluge za poduzetnike i tvrtke u Istri. S više od 25 godina iskustva i 50+ aktivnih klijenata, vaše poslovanje je u sigurnim rukama.",
+      "items": [
+        "Vođenje poslovnih knjiga",
+        "Obračun plaća i doprinosa",
+        "Porezne prijave i savjetovanje",
+        "Financijska izvješća",
+        "Godišnji obračun"
+      ],
+      "why_title": "Zašto BRID?",
+      "why_text": "Više od 25 godina iskustva, 50+ aktivnih klijenata i osobni pristup svakom poduzetniku. Vaše poslovanje je u sigurnim rukama.",
+      "cta": "Dogovorite konzultacije"
+    }
+  },
+  "gallery": {
+    "title": "Naši radovi",
+    "intro": "Svaki projekt je priča za sebe. Pogledajte dio onoga što smo izgradili, uredili i ostvarili kroz više od 25 godina rada.",
+    "filter_all": "Sve",
+    "filter_construction": "Građevinski radovi",
+    "filter_plumbing": "Vodoinstalacije",
+    "filter_prefab": "Montažni objekti",
+    "filter_investments": "Naše investicije",
+    "investment_label": "Naša investicija"
+  },
+  "references": {
+    "title": "Reference",
+    "intro": "Ponosni smo na projekte koje smo realizirali za institucije, poduzetnike i privatne investitore širom Istre.",
+    "cat_public": "Javni sektor i institucije",
+    "cat_hospitality": "Ugostiteljstvo i turizam",
+    "cat_commercial": "Poslovni prostori i infrastruktura"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "intro": "Imate projekt na umu? Javite nam se — odgovaramo brzo.",
+    "address": "Proštinske bune 41, 52100 Pula",
+    "phone": "052 545 197",
+    "email": "info@brid.hr",
+    "form_name": "Ime i prezime",
+    "form_email": "Email",
+    "form_phone": "Telefon",
+    "form_service": "Usluga koja vas zanima",
+    "form_service_placeholder": "Odaberite uslugu...",
+    "form_service_construction": "Građevinski radovi",
+    "form_service_plumbing": "Vodoinstalacije",
+    "form_service_prefab": "Montažni objekti",
+    "form_service_accounting": "Računovodstvo",
+    "form_service_other": "Ostalo",
+    "form_message": "Poruka",
+    "form_message_placeholder": "Opišite svoj projekt...",
+    "form_gdpr": "Slanjem ovog obrasca pristajete na obradu osobnih podataka u skladu s GDPR-om.",
+    "form_submit": "Pošalji upit",
+    "form_success": "Hvala! Vaš upit je poslan. Odgovorit ćemo u najkraćem roku.",
+    "form_error": "Došlo je do greške. Pokušajte ponovno ili nas kontaktirajte direktno."
+  },
+  "careers": {
+    "title": "Postani dio tima",
+    "intro": "Uvijek smo otvoreni za suradnju s kvalitetnim ljudima. Ako si iskusan u građevini, vodoinstalacijama ili računovodstvu i tražiš stabilnu ekipu — javi se.",
+    "apply": "Prijavi se",
+    "position1_title": "Građevinski radnik",
+    "position1_desc": "Iskustvo u građevinskim radovima, adaptacijama, fasadama. Vozačka dozvola B kategorije poželjna.",
+    "position1_tag": "Građevina",
+    "position2_title": "Vodoinstalater",
+    "position2_desc": "Iskustvo u kućnim i industrijskim vodoinstalacijama. Poznavanje PPR, PVC i bakrenih sustava.",
+    "position2_tag": "Vodoinstalacije",
+    "position3_title": "Monter montažnih objekata",
+    "position3_desc": "Iskustvo u montaži SIP panela i prefabriciranih konstrukcija. Rad na terenu.",
+    "position3_tag": "Montaža",
+    "position4_title": "Računovodstveni referent",
+    "position4_desc": "Iskustvo u vođenju poslovnih knjiga, obračunu plaća i poreznim prijavama.",
+    "position4_tag": "Ured",
+    "modal_title": "Prijava za poziciju",
+    "modal_name": "Ime i prezime",
+    "modal_email": "Email",
+    "modal_phone": "Telefon",
+    "modal_message": "Poruka",
+    "modal_cv": "Životopis (PDF, DOC, DOCX, max 5MB)",
+    "modal_gdpr": "Slanjem ovog obrasca pristajete na obradu osobnih podataka u skladu s GDPR-om.",
+    "modal_submit": "Pošalji prijavu",
+    "modal_success": "Hvala na prijavi! Javit ćemo vam se u najkraćem roku.",
+    "modal_error": "Došlo je do greške. Pokušajte ponovno."
+  },
+  "footer": {
+    "tagline": "We can build it for you.",
+    "services_title": "Usluge",
+    "company_title": "Tvrtka",
+    "about": "O nama",
+    "gallery": "Naši radovi",
+    "references": "Reference",
+    "careers": "Postani dio tima",
+    "contact": "Kontakt",
+    "copyright": "© 2026 BRID d.o.o. Sva prava pridržana.",
+    "privacy": "Politika privatnosti"
+  },
+  "privacy": {
+    "title": "Politika privatnosti",
+    "content": "BRID d.o.o., Proštinske bune 41, 52100 Pula, OIB: [OIB], kao voditelj obrade osobnih podataka, prikuplja i obrađuje osobne podatke u skladu s Općom uredbom o zaštiti podataka (GDPR). Prikupljamo samo podatke koje nam dobrovoljno pružite putem kontakt formi na našoj web stranici: ime i prezime, email adresu, telefonski broj i sadržaj poruke. Vaše podatke koristimo isključivo za odgovaranje na vaše upite i ne dijelimo ih s trećim stranama. Podatke čuvamo onoliko dugo koliko je potrebno za ispunjenje svrhe za koju su prikupljeni. Imate pravo na pristup, ispravak, brisanje i prijenos svojih podataka. Za sva pitanja vezana uz zaštitu osobnih podataka, obratite nam se na info@brid.hr."
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "gallery": "Our Work",
+    "references": "References",
+    "contact": "Contact",
+    "careers": "Join the Team",
+    "construction": "Construction",
+    "plumbing": "Plumbing",
+    "prefab": "Prefab Buildings",
+    "accounting": "Accounting"
+  },
+  "lang": {
+    "hr": "HR",
+    "en": "EN"
+  },
+  "hero": {
+    "eyebrow": "BRID d.o.o. · Pula, Istria",
+    "title1": "We Build. We Install.",
+    "title2": "We Deliver.",
+    "subtitle": "Over 25 years of experience in construction, plumbing, and prefab buildings.",
+    "cta": "Request a Quote",
+    "card1_title": "Construction",
+    "card1_desc": "Renovations, facades, turnkey",
+    "card2_title": "Plumbing",
+    "card2_desc": "Residential and municipal networks",
+    "card3_title": "Prefab Buildings",
+    "card3_desc": "SIP panels, any location",
+    "card4_title": "Accounting",
+    "card4_desc": "Complete services for businesses"
+  },
+  "about": {
+    "title": "BRID d.o.o. — Over 25 Years of Experience",
+    "text": "BRID d.o.o. was founded in Pula with a vision of providing complete construction services across Istria. From small apartment renovations to major infrastructure projects like the Pula North Agglomeration, our team of 15+ professionals covers everything — from the first excavation to handing over the keys. Alongside construction, we successfully run an accounting office serving over 50 active clients.",
+    "stat1_num": "25+",
+    "stat1_label": "Years of Experience",
+    "stat2_num": "200+",
+    "stat2_label": "Completed Projects",
+    "stat3_num": "50+",
+    "stat3_label": "Accounting Clients",
+    "stat4_num": "15+",
+    "stat4_label": "Team Members"
+  },
+  "services": {
+    "construction": {
+      "title": "Construction",
+      "intro": "With over 25 years of field experience, we perform all types of construction work — from site preparation to key handover. We operate across Istria and, when needed, throughout Croatia.",
+      "items": [
+        "Excavation and earthworks",
+        "Renovations and reconstructions",
+        "Ventilated facades",
+        "Turnkey building construction",
+        "Knauf partition walls and suspended ceilings",
+        "Plastering and surface preparation",
+        "Painting",
+        "Aluminium joinery",
+        "Other construction works"
+      ],
+      "why_title": "Why BRID?",
+      "why_text": "Experienced team, own machinery and equipment, and the flexibility to respond to every request — from minor renovations to complete construction.",
+      "cta": "Request a Quote"
+    },
+    "plumbing": {
+      "title": "Plumbing",
+      "intro": "We perform all types of plumbing work — from residential installations and underfloor heating to complex water supply networks. Experience gained on projects like the Pula North Agglomeration guarantees quality and reliability at every level.",
+      "items": [
+        "Residential plumbing — water supply, sewage, bathroom, WC, kitchen",
+        "Underfloor heating — thermal insulation and pipe installation",
+        "Water supply network — main pipelines, valve cabinets, water meter shafts",
+        "Renovation and reconstruction of existing installations",
+        "Connections to public network"
+      ],
+      "why_title": "Why BRID?",
+      "why_text": "Experience on projects like the Pula North Agglomeration guarantees quality and reliability at every level — from a home bathroom to a main pipeline.",
+      "cta": "Request a Quote"
+    },
+    "prefab": {
+      "title": "Prefab Buildings",
+      "intro": "We design and build prefab structures from SIP panels — fast, quality construction at any location. From hospitality venues to offices and sanitary facilities, we go where others can't.",
+      "items": [
+        "Prefab hospitality venues — bars, fast food, restaurants",
+        "Prefab offices and commercial spaces",
+        "Prefab sanitary facilities",
+        "Prefab laundry rooms",
+        "Customized for any location and purpose — including hard-to-reach sites"
+      ],
+      "tab1": "SIP Panels",
+      "tab2": "Custom Built",
+      "why_title": "Why BRID?",
+      "why_text": "We go where others can't — Beach Bar Pleme in Rakalj is accessible only by footpath, and we built it from the ground up.",
+      "cta": "Request a Quote"
+    },
+    "accounting": {
+      "title": "Accounting",
+      "intro": "The BRID d.o.o. accounting office provides complete accounting services for entrepreneurs and companies in Istria. With over 25 years of experience and 50+ active clients, your business is in safe hands.",
+      "items": [
+        "Bookkeeping",
+        "Payroll and contributions",
+        "Tax returns and consulting",
+        "Financial reports",
+        "Annual accounts"
+      ],
+      "why_title": "Why BRID?",
+      "why_text": "Over 25 years of experience, 50+ active clients, and a personal approach to every entrepreneur. Your business is in safe hands.",
+      "cta": "Schedule a Consultation"
+    }
+  },
+  "gallery": {
+    "title": "Our Work",
+    "intro": "Every project tells a story. Take a look at some of what we've built, renovated, and accomplished over 25+ years.",
+    "filter_all": "All",
+    "filter_construction": "Construction",
+    "filter_plumbing": "Plumbing",
+    "filter_prefab": "Prefab Buildings",
+    "filter_investments": "Our Investments",
+    "investment_label": "Our Investment"
+  },
+  "references": {
+    "title": "References",
+    "intro": "We are proud of the projects we have completed for institutions, entrepreneurs, and private investors across Istria.",
+    "cat_public": "Public Sector & Institutions",
+    "cat_hospitality": "Hospitality & Tourism",
+    "cat_commercial": "Commercial & Infrastructure"
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Have a project in mind? Get in touch — we respond quickly.",
+    "address": "Proštinske bune 41, 52100 Pula",
+    "phone": "052 545 197",
+    "email": "info@brid.hr",
+    "form_name": "Full Name",
+    "form_email": "Email",
+    "form_phone": "Phone",
+    "form_service": "Service You're Interested In",
+    "form_service_placeholder": "Select a service...",
+    "form_service_construction": "Construction",
+    "form_service_plumbing": "Plumbing",
+    "form_service_prefab": "Prefab Buildings",
+    "form_service_accounting": "Accounting",
+    "form_service_other": "Other",
+    "form_message": "Message",
+    "form_message_placeholder": "Describe your project...",
+    "form_gdpr": "By submitting this form, you agree to the processing of personal data in accordance with GDPR.",
+    "form_submit": "Send Inquiry",
+    "form_success": "Thank you! Your inquiry has been sent. We'll respond as soon as possible.",
+    "form_error": "An error occurred. Please try again or contact us directly."
+  },
+  "careers": {
+    "title": "Join the Team",
+    "intro": "We're always open to working with quality people. If you're experienced in construction, plumbing, or accounting and looking for a stable team — get in touch.",
+    "apply": "Apply",
+    "position1_title": "Construction Worker",
+    "position1_desc": "Experience in construction work, renovations, facades. Category B driving license preferred.",
+    "position1_tag": "Construction",
+    "position2_title": "Plumber",
+    "position2_desc": "Experience in residential and industrial plumbing. Knowledge of PPR, PVC, and copper systems.",
+    "position2_tag": "Plumbing",
+    "position3_title": "Prefab Assembly Technician",
+    "position3_desc": "Experience in SIP panel assembly and prefabricated structures. Field work.",
+    "position3_tag": "Assembly",
+    "position4_title": "Accounting Associate",
+    "position4_desc": "Experience in bookkeeping, payroll, and tax returns.",
+    "position4_tag": "Office",
+    "modal_title": "Apply for Position",
+    "modal_name": "Full Name",
+    "modal_email": "Email",
+    "modal_phone": "Phone",
+    "modal_message": "Message",
+    "modal_cv": "CV (PDF, DOC, DOCX, max 5MB)",
+    "modal_gdpr": "By submitting this form, you agree to the processing of personal data in accordance with GDPR.",
+    "modal_submit": "Submit Application",
+    "modal_success": "Thank you for applying! We'll get back to you shortly.",
+    "modal_error": "An error occurred. Please try again."
+  },
+  "footer": {
+    "tagline": "We can build it for you.",
+    "services_title": "Services",
+    "company_title": "Company",
+    "about": "About",
+    "gallery": "Our Work",
+    "references": "References",
+    "careers": "Join the Team",
+    "contact": "Contact",
+    "copyright": "© 2026 BRID d.o.o. All rights reserved.",
+    "privacy": "Privacy Policy"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "content": "BRID d.o.o., Proštinske bune 41, 52100 Pula, OIB: [OIB], as the data controller, collects and processes personal data in accordance with the General Data Protection Regulation (GDPR). We only collect data that you voluntarily provide through the contact forms on our website: name, email address, phone number, and message content. We use your data exclusively to respond to your inquiries and do not share it with third parties. We retain data only as long as necessary to fulfill the purpose for which it was collected. You have the right to access, rectify, delete, and transfer your data. For any questions regarding data protection, please contact us at info@brid.hr."
+  }
+}
